@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sunjay Rajan | Digital Solutions & Business Growth Consultant</title>
+<meta name="description" content="Sunjay Rajan helps businesses grow through mobile app development, website development, CRM automation, company research and business growth strategies.">
+<meta name="keywords" content="business growth consultant Kolkata, mobile app development, website development, CRM development, business automation, company research, digital transformation India">
+<meta property="og:title" content="Sunjay Rajan | Digital Solutions & Business Growth Consultant">
+<meta property="og:description" content="Transforming businesses through technology, intelligence and innovation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sunjayrajan.netlify.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2563ff;--purple:#8b5cf6;--magenta:#ff2fb9;--orange:#ff7a18;--cyan:#00e5ff;--ink:#070b1c;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--ink);color:#eef2ff;line-height:1.6;overflow-x:hidden}
+h1,h2,h3,.brand{font-family:Sora,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.container{width:min(1180px,92%);margin:auto}
+section{padding:96px 0;position:relative}
+.grad-text{background:linear-gradient(90deg,var(--cyan),var(--blue),var(--purple),var(--magenta),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:700;border:0;cursor:pointer;transition:.25s}
+.btn-primary{background:linear-gradient(90deg,var(--blue),var(--purple),var(--magenta));color:#fff;box-shadow:0 10px 30px rgba(139,92,246,.35)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 42px rgba(255,47,185,.42)}
+.btn-ghost{border:1px solid var(--line);color:#fff;background:rgba(255,255,255,.05)}
+.btn-ghost:hover{border-color:var(--cyan);color:var(--cyan)}
+header{position:fixed;inset:0 0 auto;z-index:50;backdrop-filter:blur(16px);background:rgba(7,11,28,.72);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800}
+.brand small{display:block;font-weight:500;font-size:11px;color:#9fb0d8}
+.nav-links{display:flex;gap:26px;font-size:14px}
+.nav-links a:hover{color:var(--cyan)}
+.menu-btn{display:none;background:none;border:0;color:#fff;font-size:26px}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:130px;background:radial-gradient(900px 500px at 15% 10%,rgba(37,99,255,.30),transparent),radial-gradient(800px 500px at 85% 20%,rgba(255,47,185,.24),transparent),radial-gradient(700px 500px at 50% 100%,rgba(0,229,255,.18),transparent)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+.eyebrow{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#a8c7ff;background:rgba(255,255,255,.05)}
+.hero h1{font-size:clamp(2.4rem,5.6vw,4.5rem);margin:22px 0}
+.hero p{color:#c3cde8;font-size:1.08rem;max-width:640px}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;margin-top:34px}
+.stats{display:flex;gap:34px;margin-top:48px;flex-wrap:wrap}
+.stats b{font-family:Sora;font-size:1.7rem;display:block}
+.stats span{font-size:12px;color:#9fb0d8;letter-spacing:.08em;text-transform:uppercase}
+.logo-wrap{display:grid;place-items:center;text-align:center}
+.sr-logo{width:min(300px,68vw);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(from 0deg,var(--cyan),var(--blue),var(--purple),var(--magenta),var(--orange),var(--cyan));animation:spin 14s linear infinite;box-shadow:0 0 55px rgba(0,229,255,.35),0 0 100px rgba(255,47,185,.25)}
+.sr-logo::after{content:"";position:absolute;inset:11px;border-radius:50%;background:#070b1c}
+.sr-text{position:relative;z-index:2;font-family:Sora;font-weight:800;font-size:clamp(3.2rem,9vw,5.4rem);background:linear-gradient(90deg,var(--cyan),var(--blue),var(--magenta));-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes spin{to{transform:rotate(360deg)}}
+.logo-name{margin-top:24px;font-family:Sora;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.logo-role{color:#9fb0d8;font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-top:6px}
+.section-head{max-width:760px;margin-bottom:52px}
+.section-head h2{font-size:clamp(1.9rem,4vw,3rem)}
+.section-head p{color:#b8c4e0;margin-top:14px}
+.services{background:linear-gradient(180deg,#070b1c,#0b1030 60%,#070b1c)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px;transition:.3s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:-60% 50% auto;width:180%;height:180%;background:conic-gradient(from 0deg,transparent,rgba(0,229,255,.12),transparent);animation:spin 16s linear infinite;opacity:.55}
+.card:hover{transform:translateY(-8px);border-color:rgba(0,229,255,.5);box-shadow:0 24px 60px rgba(37,99,255,.18)}
+.card>*{position:relative;z-index:2}
+.icon{width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:linear-gradient(135deg,rgba(0,229,255,.2),rgba(139,92,246,.25));border:1px solid var(--line);margin-bottom:20px}
+.card h3{font-size:1.2rem;margin-bottom:12px}
+.card ul{list-style:none;color:#b8c4e0;font-size:14px}
+.card li{padding-left:18px;position:relative;margin-bottom:8px}
+.card li::before{content:"◆";position:absolute;left:0;color:var(--cyan);font-size:9px;top:7px}
+.why{background:radial-gradient(700px 400px at 80% 20%,rgba(255,122,24,.18),transparent),radial-gradient(700px 400px at 10% 80%,rgba(139,92,246,.22),transparent)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.value{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-bottom:16px}
+.value b{display:block;margin-bottom:4px}
+.value span{color:#b8c4e0;font-size:14px}
+.contact{background:linear-gradient(180deg,#070b1c,#0d1233)}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px}
+.contact-box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:30px}
+.contact-actions{display:flex;flex-direction:column;gap:12px;margin-top:24px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#9fb0d8}
+input,select,textarea{padding:14px 16px;border-radius:12px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:#fff;font:inherit;outline:none;transition:.2s}
+input:focus,select:focus,textarea:focus{border-color:var(--cyan);box-shadow:0 0 0 3px rgba(0,229,255,.14)}
+textarea{min-height:130px;resize:vertical}
+.form-note{grid-column:1/-1;font-size:12px;color:#8fa0c8}
+.success{display:none;grid-column:1/-1;padding:18px;border-radius:14px;background:rgba(0,229,255,.12);border:1px solid rgba(0,229,255,.4);color:#d8fbff}
+footer{border-top:1px solid var(--line);padding:60px 0 30px;background:#05070f}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+.footer-grid h4{margin-bottom:16px;font-size:15px}
+.footer-grid a{display:block;color:#9fb0d8;font-size:14px;margin-bottom:9px}
+.footer-grid a:hover{color:var(--cyan)}
+.copyright{border-top:1px solid var(--line);margin-top:44px;padding-top:22px;color:#7d8cab;font-size:13px;text-align:center}
+.reveal{opacity:0;transform:translateY(28px);transition:.7s ease}
+.reveal.visible{opacity:1;transform:none}
+.whatsapp{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;font-size:28px;box-shadow:0 12px 30px rgba(37,211,102,.45)}
+@media(max-width:960px){.hero-grid,.why-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr 1fr}.nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:rgba(7,11,28,.97);padding:22px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu-btn{display:block}}
+@media(max-width:620px){section{padding:70px 0}.cards,form{grid-template-columns:1fr}.stats{gap:22px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a href="#home" class="brand"><span class="sr-text" style="font-size:1.5rem">SR</span><span>SUNJAY RAJAN<small>Digital Solutions & Growth</small></span></a>
+<nav class="nav-links" id="nav"><a href="#services">Services</a><a href="#why">Why Sunjay</a><a href="#contact">Enquiry</a><a href="#contact">Contact</a></nav>
+<button class="menu-btn" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+<div class="reveal">
+<span class="eyebrow">Digital Solutions • Business Growth Consulting</span>
+<h1>Transforming Businesses Through <span class="grad-text">Technology, Intelligence & Innovation.</span></h1>
+<p>From mobile applications and website development to intelligent CRM solutions and deep business research, I help businesses grow smarter, connect better and achieve higher turnover.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#services">EXPLORE MY SERVICES</a><a class="btn btn-ghost" href="#contact">LET’S DISCUSS YOUR BUSINESS</a></div>
+<div class="stats"><div><b>5</b><span>Core Solutions</span></div><div><b>100%</b><span>Customised Approach</span></div><div><b>Growth</b><span>Focused Consulting</span></div></div>
+</div>
+<div class="logo-wrap reveal"><div class="sr-logo"><span class="sr-text">SR</span></div><div class="logo-name">Sunjay Rajan</div><div class="logo-role">Your Business. Our Technology. Unlimited Possibilities.</div></div>
+</div></section>
+
+<section class="services" id="services"><div class="container">
+<div class="section-head reveal"><span class="eyebrow">Our Services</span><h2>Solutions built for <span class="grad-text">growth and performance</span></h2><p>Practical technology and consulting services designed to improve customer engagement, operational efficiency, lead conversion and business turnover.</p></div>
+<div class="cards">
+<article class="card reveal"><div class="icon">📱</div><h3>Mobile Application Development</h3><ul><li>Android and iOS application development</li><li>Custom mobile applications for businesses</li><li>Customer engagement and loyalty applications</li><li>Business automation through mobile technology</li></ul></article>
+<article class="card reveal"><div class="icon">🌐</div><h3>Website Design & Development</h3><ul><li>Professional business websites</li><li>E-commerce websites</li><li>Responsive mobile-friendly websites</li><li>Landing pages for lead generation</li><li>Website maintenance and upgrades</li></ul></article>
+<article class="card reveal"><div class="icon">⚙️</div><h3>CRM Development & Business Automation</h3><ul><li>Custom-built CRM systems</li><li>Customer database management</li><li>Lead tracking and enquiry management</li><li>Sales follow-up automation</li><li>Customer retention and relationship management</li><li>Business reporting dashboards</li></ul></article>
+<article class="card reveal"><div class="icon">🔍</div><h3>Deep Company Research & Business Intelligence</h3><ul><li>Detailed research of companies and industries</li><li>Competitor analysis</li><li>Market opportunity identification</li><li>Customer behaviour analysis</li><li>Business performance evaluation</li><li>Identification of growth opportunities</li></ul></article>
+<article class="card reveal"><div class="icon">📈</div><h3>Business Growth & Turnover Improvement</h3><ul><li>Analysis of existing business operations</li><li>Identification of sales gaps and missed opportunities</li><li>Strategies to increase turnover</li><li>Improved customer acquisition and retention</li><li>Digital marketing and lead-generation strategies</li><li>Practical profitability improvement plans</li></ul></article>
+<article class="card reveal"><div class="icon">🤝</div><h3>One-to-One Business Consultation</h3><ul><li>Understanding your business goals and challenges</li><li>Technology roadmap and digital transformation guidance</li><li>Research-led recommendations</li><li>Actionable growth and automation plan</li></ul></article>
+</div></div></section>
+
+<section class="why" id="why"><div class="container why-grid">
+<div class="reveal"><span class="eyebrow">Why Work With Sunjay Rajan</span><h2>Technology is not just about going digital. It’s about <span class="grad-text">growing your business.</span></h2><p style="color:#b8c4e0;margin-top:16px">Every recommendation is shaped around your business model, customers, market and growth objectives—not a generic template.</p></div>
+<div class="reveal">
+<div class="value"><div class="icon">🚀</div><div><b>Technology-driven solutions</b><span>Modern digital tools that support real business outcomes.</span></div></div>
+<div class="value"><div class="icon">📊</div><div><b>Research-based recommendations</b><span>Insights based on market, competitor and customer analysis.</span></div></div>
+<div class="value"><div class="icon">🎯</div><div><b>Customised for your business</b><span>Solutions aligned to your operations, audience and objectives.</span></div></div>
+<div class="value"><div class="icon">💰</div><div><b>Measurable business growth</b><span>A focus on leads, conversions, retention, efficiency and turnover.</span></div></div>
+<div class="value"><div class="icon">🧭</div><div><b>Practical, result-oriented strategies</b><span>Clear actions that can be implemented and tracked.</span></div></div>
+<div class="value"><div class="icon">👤</div><div><b>One-to-one consultation</b><span>Direct, focused guidance for your business priorities.</span></div></div>
+</div></div></section>
+
+<section class="contact" id="contact"><div class="container">
+<div class="section-head reveal"><span class="eyebrow">Business Enquiry</span><h2>Let’s discuss your <span class="grad-text">next growth opportunity</span></h2><p>Share your requirement and receive a considered response about how technology, research and strategy can support your business.</p></div>
+<div class="contact-grid">
+<div class="contact-box reveal">
+<h3>Contact Sunjay Rajan</h3>
+<p style="color:#b8c4e0;margin-top:12px">Available for business consultation, digital solution planning and growth-strategy discussions.</p>
+<p style="margin-top:22px"><b>Mobile:</b><br><a href="tel:+919836264555">+91 98362 64555</a></p>
+<p style="margin-top:14px"><b>Email:</b><br><a href="mailto:sunjayrajan@gmail.com">sunjayrajan@gmail.com</a></p>
+<div class="contact-actions"><a class="btn btn-primary" href="tel:+919836264555">📞 Call Now</a><a class="btn btn-ghost" href="mailto:sunjayrajan@gmail.com">✉️ Send Email</a><a class="btn btn-ghost" href="https://wa.me/919836264555?text=Hello%20Sunjay%2C%20I%20would%20like%20to%20discuss%20a%20business%20requirement." target="_blank" rel="noopener">💬 WhatsApp Enquiry</a></div>
+</div>
+<form class="contact-box reveal" name="business-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you">
+<input type="hidden" name="form-name" value="business-enquiry">
+<p hidden><label>Do not fill this field: <input name="bot-field"></label></p>
+<div class="field"><label for="name">Name *</label><input id="name" name="name" required></div>
+<div class="field"><label for="company">Company / Business Name *</label><input id="company" name="company" required></div>
+<div class="field"><label for="mobile">Mobile Number *</label><input id="mobile" name="mobile" type="tel" pattern="[0-9+ ]{8,}" required></div>
+<div class="field"><label for="email">Email Address *</label><input id="email" name="email" type="email" required></div>
+<div class="field"><label for="city">City *</label><input id="city" name="city" required></div>
+<div class="field"><label for="service">Type of Service Required *</label><select id="service" name="service" required><option value="">Select a service</option><option>Mobile App Development</option><option>Website Design & Development</option><option>CRM Development</option><option>Company Research</option><option>Business Growth Strategies</option><option>Other Requirements</option></select></div>
+<div class="field full"><label for="message">Brief Description of Your Business / Requirement *</label><textarea id="message" name="message" required></textarea></div>
+<div class="field"><label for="budget">Expected Budget (Optional)</label><input id="budget" name="budget"></div>
+<div class="field"><label for="contact_method">Preferred Contact Method</label><select id="contact_method" name="contact_method"><option>Phone Call</option><option>WhatsApp</option><option>Email</option></select></div>
+<p class="success" id="success">Thank you. Your enquiry has been submitted successfully. Sunjay Rajan will contact you shortly.</p>
+<p class="form-note">Your details are used only to respond to your business enquiry.</p>
+<div class="field full"><button class="btn btn-primary" type="submit" style="justify-content:center">SUBMIT ENQUIRY</button></div>
+</form>
+</div></div></section>
+</main>
+
+<footer><div class="container">
+<div class="footer-grid">
+<div><div class="brand"><span class="sr-text" style="font-size:1.4rem">SR</span><span>SUNJAY RAJAN<small>Digital Solutions & Business Growth Consultant</small></span></div><p style="color:#9fb0d8;font-size:14px;margin-top:16px">Your Business. Our Technology. Unlimited Possibilities.</p></div>
+<div><h4>Quick Links</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#why">Why Sunjay</a><a href="#contact">Business Enquiry</a></div>
+<div><h4>Services</h4><a href="#services">Mobile App Development</a><a href="#services">Website Development</a><a href="#services">CRM & Automation</a><a href="#services">Company Research</a><a href="#services">Business Growth Strategies</a></div>
+<div><h4>Contact</h4><a href="tel:+919836264555">+91 98362 64555</a><a href="mailto:sunjayrajan@gmail.com">sunjayrajan@gmail.com</a><a href="https://wa.me/919836264555" target="_blank" rel="noopener">WhatsApp Enquiry</a></div>
+</div>
+<div class="copyright">© <span id="year"></span> Sunjay Rajan. All rights reserved.</div>
+</div></footer>
+<a class="whatsapp" href="https://wa.me/919836264555?text=Hello%20Sunjay%2C%20I%20would%20like%20to%20discuss%20a%20business%20requirement." aria-label="WhatsApp enquiry" target="_blank" rel="noopener">✆</a>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+const f=document.forms['business-enquiry'];
+f.addEventListener('submit',()=>{setTimeout(()=>{f.reset();document.getElementById('success').style.display='block';document.getElementById('success').scrollIntoView({behavior:'smooth',block:'center'})},400)});
+</script>
+</body>
+</html>
